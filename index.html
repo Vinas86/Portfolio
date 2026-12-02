@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Vinicius Albino — Portfólio de Análise de Dados, Power Platform, SQL, Python e TI. Projetos com Power BI, Power Apps, Power Fx, SharePoint, Excel, Suporte Técnico e Gestão Ágil Scrum." />
+  <title>Vinicius Albino // Data &amp; Power Platform — Cyberpunk Portfolio</title>
+
+  <!-- Meta tags para pré-visualização no LinkedIn / Redes Sociais -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Vinicius Albino // Análise de Dados, Power Platform &amp; TI" />
+  <meta property="og:description" content="Portfólio profissional de Vinicius Albino: Power BI, Power Apps, SQL, Python, SharePoint, Suporte de TI e Gestão Ágil Scrum." />
+  <meta property="og:image" content="logo.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Vinicius Albino // Data &amp; Power Platform" />
+  <meta name="twitter:description" content="Portfólio de Análise de Dados, Power Platform, SQL, Python e TI." />
+
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="shortcut icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="cyberpunk.css" />
+</head>
+
+<body>
+  <!-- Elementos visuais de fundo e cursor -->
+  <div class="cyber-cursor" id="cyber-cursor"></div>
+  <canvas id="cyber-canvas"></canvas>
+  <div class="cyber-grid-overlay"></div>
+
+  <!-- ═══ HUD SUPERIOR ═══ -->
+  <header class="cyber-hud-top">
+    <div class="hud-top-inner">
+      <div class="hud-status-group">
+        <span class="hud-pill"><span class="hud-dot green"></span> DATA STREAM: OPTIMAL</span>
+        <span class="hud-pill"><span class="hud-dot cyan"></span> POWER PLATFORM: ONLINE</span>
+        <span class="hud-pill"><span class="hud-dot yellow"></span> SQL SERVER: CONNECTED</span>
+        <span class="hud-pill hud-relic"><span class="hud-dot red"></span> SCRUM SPRINT: ON TRACK</span>
+        <span class="hud-pill" id="hud-time">2077.10.31 // 08:58:00</span>
+      </div>
+      <div class="hud-controls-group">
+        <button class="hud-btn active" id="toggle-sound" title="Alternar Efeitos Sonoros Web Audio">🔊 SFX: ON</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══ NAVEGAÇÃO ═══ -->
+  <nav class="cyber-nav" id="cyber-nav">
+    <div class="nav-container">
+      <a href="#home" class="cyber-logo">
+        <div class="logo-tag"><span>VA</span></div>
+        <div class="logo-text">DATA &amp; POWER PLATFORM<span>//2077</span></div>
+      </a>
+
+      <ul class="cyber-nav-links">
+        <li class="cyber-nav-item"><a href="#dossier">// 01. PERFIL</a></li>
+        <li class="cyber-nav-item"><a href="#cyberware">// 02. HABILIDADES</a></li>
+        <li class="cyber-nav-item"><a href="#projetos">// 03. PROJETOS</a></li>
+        <li class="cyber-nav-item"><a href="#terminal">// 04. TERMINAL</a></li>
+        <li class="cyber-nav-item"><a href="#contact">// 05. CONTATO</a></li>
+      </ul>
+
+      <a href="#projetos" class="nav-cta-btn">
+        <span>VER PROJETOS</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7" /></svg>
+      </a>
+
+      <button class="cyber-burger" id="cyber-burger" aria-label="Abrir Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Menu Mobile -->
+  <div class="cyber-mobile-drawer" id="cyber-mobile-drawer">
+    <a href="#dossier">// 01. PERFIL (SOBRE)</a>
+    <a href="#cyberware">// 02. HABILIDADES</a>
+    <a href="#projetos">// 03. PROJETOS</a>
+    <a href="#terminal">// 04. CYBERDECK (CLI)</a>
+    <a href="#contact">// 05. CONTATO</a>
+  </div>
+
+  <!-- ═══ HERO / APRESENTAÇÃO ═══ -->
+  <section class="cyber-hero" id="home">
+    <div class="hero-glow-orb"></div>
+    <div class="hero-hazard-strip"></div>
+
+    <div class="hero-container">
+      <!-- Coluna Esquerda -->
+      <div class="hero-info-col">
+        <div class="hero-badge-row">
+          <span class="hero-corp-tag">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><polygon points="12,2 22,22 2,22" /></svg>
+            DATA ANALYTICS &amp; IT SPECIALIST
+          </span>
+        </div>
+
+        <div class="hero-eyebrow"><span>PORTFÓLIO PROFISSIONAL // PERFIL TÉCNICO</span></div>
+
+        <h1 class="hero-title">
+          <span class="title-yellow glitch-text" data-text="VINICIUS">VINICIUS</span>
+          <span class="title-cyan glitch-text" data-text="ALBINO">ALBINO</span>
+        </h1>
+
+        <span class="hero-jp-sub">ヴィニシウス・アルビノ // データアナリスト &amp; ITスペシャリスト</span>
+
+        <p class="hero-desc">
+          Profissional especializado em <em>Power BI e Análise de Dados</em>, desenvolvimento de soluções corporativas
+          com <em>Microsoft Power Apps &amp; Power Fx</em>, modelagem de <em>bancos de dados SQL</em>, fundamentos de
+          programação em <em>Python</em> e ecossistema Microsoft (<em>SharePoint, Lists e Excel</em>). Experiência sólida em
+          <em>suporte técnico e infraestrutura de TI, Help Desk</em> e gestão ágil de projetos com <em>Scrum e Trello</em>.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#projetos" class="cp-btn-primary">
+            <span>EXPLORAR PROJETOS</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7" /></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Coluna Direita: Cartão de Perfil -->
+      <div class="hero-holo-deck">
+        <div class="deck-frame">
+          <div class="deck-header">
+            <div class="deck-title">
+              <div class="deck-status-led"></div>
+              <span>TECH-DECK MK.V // CORE PROFILE</span>
+            </div>
+            <span class="deck-id-tag">ID: #884-VA</span>
+          </div>
+
+          <div class="deck-avatar-box">
+            <div class="deck-avatar-reticle"></div>
+            <div class="deck-avatar-initials">VA</div>
+            <div class="deck-avatar-label">DATA &amp; IT ANALYST</div>
+          </div>
+
+          <div class="dossier-specs">
+            <div class="spec-item"><span class="spec-key">Especialidade</span><span class="spec-val">Power BI · Power Apps</span></div>
+            <div class="spec-item"><span class="spec-key">Bancos &amp; Código</span><span class="spec-val">SQL · Python · Power Fx</span></div>
+            <div class="spec-item"><span class="spec-key">Ecossistema</span><span class="spec-val">SharePoint · Lists · Excel</span></div>
+            <div class="spec-item"><span class="spec-key">Gestão &amp; TI</span><span class="spec-val green">Scrum · Trello · Suporte</span></div>
+          </div>
+
+          <div class="deck-barcode">
+            <span>|||||| |||| |||||||| ||| ||||||</span>
+            <span>DATA LAKE ARCHIVES // 2077</span>
+          </div>
+
+          <div class="deck-quick-actions">
+            <a href="#cyberware" class="deck-mini-btn">VER HABILIDADES</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ MARQUEE ═══ -->
+  <div class="cyber-marquee">
+    <div class="marquee-track">
+      <span>POWER BI &amp; ANÁLISE DE DADOS <strong class="marquee-dot">✦</strong></span>
+      <span>POWER APPS &amp; POWER FX <strong class="marquee-dot">✦</strong></span>
+      <span>SQL &amp; MODELAGEM DE BANCOS <strong class="marquee-dot">✦</strong></span>
+      <span>PYTHON (PROGRAMAÇÃO) <strong class="marquee-dot">✦</strong></span>
+      <span>SHAREPOINT &amp; MICROSOFT LISTS <strong class="marquee-dot">✦</strong></span>
+      <span>EXCEL AVANÇADO <strong class="marquee-dot">✦</strong></span>
+      <span>GIT &amp; GITHUB <strong class="marquee-dot">✦</strong></span>
+      <span>SUPORTE TÉCNICO &amp; TI <strong class="marquee-dot">✦</strong></span>
+      <span>HELP DESK CORPORATIVO <strong class="marquee-dot">✦</strong></span>
+      <span>METODOLOGIA ÁGIL SCRUM <strong class="marquee-dot">✦</strong></span>
+      <span>TRELLO &amp; GESTÃO DE PROJETOS <strong class="marquee-dot">✦</strong></span>
+    </div>
+  </div>
+
+  <!-- ═══ SEÇÃO 1: DOSSIÊ (SOBRE) ═══ -->
+  <section class="cyber-section" id="dossier">
+    <div class="section-container">
+      <div class="section-header-block">
+        <div class="section-code-tag">SYSTEM DATABASE // DOSSIER #7701</div>
+        <h2 class="section-headline">Dossiê <span>Profissional</span></h2>
+        <p class="section-subtext">Histórico de atuação, conjunto de competências técnicas e metodologias aplicadas.</p>
+        <div class="cyber-divider"></div>
+      </div>
+
+      <div class="dossier-grid">
+        <div class="dossier-card">
+          <p class="dossier-bio-text">
+            Sou <strong>Vinicius Albino</strong>, profissional capacitado em <strong>Power BI e Análise de Dados</strong>,
+            desenvolvimento de soluções low-code com <strong>Microsoft Power Apps e Power Fx</strong>,
+            <strong>SQL e modelagem de bancos de dados</strong>, além de fundamentos de programação em <strong>Python</strong> e
+            planilhas avançadas no <strong>Excel</strong>.
+          </p>
+          <p class="dossier-bio-text">
+            Possuo sólida bagagem técnica em <strong>suporte técnico e infraestrutura de TI</strong>, atendimento
+            <strong>Help Desk a sistemas corporativos</strong> e gestão colaborativa no ecossistema Microsoft com
+            <strong>SharePoint e Microsoft Lists</strong>. Utilizo versionamento com <strong>Git e GitHub</strong> e atuo com
+            a <strong>metodologia ágil Scrum</strong> aliada ao <strong>Trello</strong> para uma gestão de demandas transparente,
+            ágil e eficiente.
+          </p>
+
+          <div class="dossier-implants-header">Tecnologias &amp; Habilidades Integradas</div>
+          <div class="implants-tag-cloud">
+            <span class="implant-pill highlight">Power BI &amp; DAX</span>
+            <span class="implant-pill highlight">Power Apps &amp; Power Fx</span>
+            <span class="implant-pill highlight">SQL &amp; Modelagem</span>
+            <span class="implant-pill highlight">Python (Programação)</span>
+            <span class="implant-pill highlight">SharePoint &amp; Lists</span>
+            <span class="implant-pill">Excel Avançado</span>
+            <span class="implant-pill">Git &amp; GitHub</span>
+            <span class="implant-pill">Suporte de TI &amp; Infraestrutura</span>
+            <span class="implant-pill">Help Desk Corporativo</span>
+            <span class="implant-pill">Metodologia Ágil Scrum</span>
+            <span class="implant-pill">Trello &amp; Gestão</span>
+          </div>
+
+          <div class="dossier-cta-row">
+            <a href="curriculo-vinicius-albino.pdf" download="Curriculo_Vinicius_Albino.pdf" class="cp-btn-primary" target="_blank" rel="noopener noreferrer">
+              <span>BAIXAR CURRÍCULO</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><polyline points="7 10 12 15 17 10" /><line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Painel Biomonitor -->
+        <div class="dossier-visual-panel">
+          <div class="hud-scanner-box">
+            <div class="matrix-header">
+              <span class="matrix-title">BIOMONITOR // MATRIZ DE COMPETÊNCIAS</span>
+              <span class="hud-dot green"></span>
+            </div>
+            <div class="neural-stat-bars">
+              <div class="stat-bar-unit">
+                <div class="stat-bar-info"><span>Power BI &amp; Análise de Dados (DAX, Dashboards)</span><span>95%</span></div>
+                <div class="cyber-meter"><div class="meter-fill" data-width="95"></div></div>
+              </div>
+              <div class="stat-bar-unit">
+                <div class="stat-bar-info"><span>Microsoft Power Apps &amp; Power Fx (Aplicações Low-Code)</span><span>92%</span></div>
+                <div class="cyber-meter"><div class="meter-fill" data-width="92"></div></div>
+              </div>
+              <div class="stat-bar-unit">
+                <div class="stat-bar-info"><span>SQL &amp; Modelagem de Banco de Dados Relacional</span><span>93%</span></div>
+                <div class="cyber-meter"><div class="meter-fill" data-width="93"></div></div>
+              </div>
+              <div class="stat-bar-unit">
+                <div class="stat-bar-info"><span>SharePoint, Microsoft Lists &amp; Excel Avançado</span><span>94%</span></div>
+                <div class="cyber-meter"><div class="meter-fill" data-width="94"></div></div>
+              </div>
+              <div class="stat-bar-unit">
+                <div class="stat-bar-info"><span>Suporte Técnico, Infraestrutura TI &amp; Help Desk</span><span>92%</span></div>
+                <div class="cyber-meter"><div class="meter-fill magenta" data-width="92"></div></div>
+              </div>
+              <div class="stat-bar-unit">
+                <div class="stat-bar-info"><span>Python (Fundamentos), Git/GitHub, Scrum &amp; Trello</span><span>88%</span></div>
+                <div class="cyber-meter"><div class="meter-fill magenta" data-width="88"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SEÇÃO 2: HABILIDADES TÉCNICAS ═══ -->
+  <section class="cyber-section" id="cyberware">
+    <div class="section-container">
+      <div class="section-header-block">
+        <div class="section-code-tag">TECHNICAL SKILLS // SUMMARY LOADOUT</div>
+        <h2 class="section-headline">Habilidades <span>Técnicas</span></h2>
+        <p class="section-subtext">Resumo das principais competências técnicas, plataformas e ferramentas corporativas.</p>
+        <div class="cyber-divider"></div>
+      </div>
+
+      <div class="cyberware-grid">
+        <div class="cyberware-card">
+          <div class="card-top-hud"><span class="card-slot-badge">DATA ANALYTICS // TÓPICO 01</span><span class="card-sync-val">95%</span></div>
+          <div class="card-icon-frame"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10" /><line x1="12" y1="20" x2="12" y2="4" /><line x1="6" y1="20" x2="6" y2="14" /></svg></div>
+          <h3 class="cyberware-name">Power BI &amp; Análise de Dados</h3>
+          <p class="cyberware-desc">Construção de relatórios e dashboards interativos, modelagem de dados, elaboração de cálculos e métricas com DAX, extração de insights estratégicos e visualização clara de indicadores de desempenho.</p>
+          <div class="cyberware-tech-tags"><span class="tech-tag">Power BI</span><span class="tech-tag">DAX</span><span class="tech-tag">Análise de Dados</span><span class="tech-tag">Dashboards</span></div>
+          <div class="cyberware-gauge-wrap"><div class="cyberware-gauge-bar" data-width="95"></div></div>
+        </div>
+
+        <div class="cyberware-card">
+          <div class="card-top-hud"><span class="card-slot-badge">LOW-CODE APPS // TÓPICO 02</span><span class="card-sync-val">92%</span></div>
+          <div class="card-icon-frame"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" /><rect x="14" y="3" width="7" height="7" /><rect x="14" y="14" width="7" height="7" /><rect x="3" y="14" width="7" height="7" /></svg></div>
+          <h3 class="cyberware-name">Power Apps &amp; Power Fx</h3>
+          <p class="cyberware-desc">Desenvolvimento de aplicativos corporativos low-code/no-code, automação de processos internos, lógica condicional com linguagem declarativa Power Fx e integração direta com repositórios de dados.</p>
+          <div class="cyberware-tech-tags"><span class="tech-tag">Power Apps</span><span class="tech-tag">Power Fx</span><span class="tech-tag">Power Platform</span><span class="tech-tag">Automação</span></div>
+          <div class="cyberware-gauge-wrap"><div class="cyberware-gauge-bar" data-width="92"></div></div>
+        </div>
+
+        <div class="cyberware-card">
+          <div class="card-top-hud"><span class="card-slot-badge">DATABASE CORE // TÓPICO 03</span><span class="card-sync-val">93%</span></div>
+          <div class="card-icon-frame"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3" /><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" /><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" /></svg></div>
+          <h3 class="cyberware-name">SQL &amp; Modelagem de Dados</h3>
+          <p class="cyberware-desc">Modelagem de bancos de dados relacionais, estruturação de tabelas, integridade referencial, consultas SQL com Joins, agregações, filtros e manipulação eficiente de dados para alimentar sistemas e relatórios.</p>
+          <div class="cyberware-tech-tags"><span class="tech-tag">SQL</span><span class="tech-tag">Modelagem Relacional</span><span class="tech-tag">Bancos de Dados</span><span class="tech-tag">Consultas</span></div>
+          <div class="cyberware-gauge-wrap"><div class="cyberware-gauge-bar" data-width="93"></div></div>
+        </div>
+
+        <div class="cyberware-card">
+          <div class="card-top-hud"><span class="card-slot-badge">PROGRAMMING // TÓPICO 04</span><span class="card-sync-val">86%</span></div>
+          <div class="card-icon-frame"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></svg></div>
+          <h3 class="cyberware-name">Python (Fundamentos)</h3>
+          <p class="cyberware-desc">Domínio dos conceitos fundamentais de programação: lógica, estruturas de dados, loops, funções, desenvolvimento de scripts para automação de tarefas rotineiras e manipulação de arquivos.</p>
+          <div class="cyberware-tech-tags"><span class="tech-tag">Python</span><span class="tech-tag">Lógica de Programação</span><span class="tech-tag">Scripts</span><span class="tech-tag">Automação</span></div>
+          <div class="cyberware-gauge-wrap"><div class="cyberware-gauge-bar" data-width="86"></div></div>
+        </div>
+
+        <div class="cyberware-card">
+          <div class="card-top-hud"><span class="card-slot-badge">COLLABORATION // TÓPICO 05</span><span class="card-sync-val">94%</span></div>
+          <div class="card-icon-frame"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><polyline points="14 2 14 8 20 8" /><line x1="16" y1="13" x2="8" y2="13" /><line x1="16" y1="17" x2="8" y2="17" /><polyline points="10 9 9 9 8 9" /></svg></div>
+          <h3 class="cyberware-name">SharePoint, Lists &amp; Excel</h3>
+          <p class="cyberware-desc">Criação e gestão de repositórios no SharePoint, estruturação de listas com Microsoft Lists como fonte de dados, além de planilhas dinâmicas no Excel com fórmulas avançadas e tabelas para suporte operacional.</p>
+          <div class="cyberware-tech-tags"><span class="tech-tag">SharePoint</span><span class="tech-tag">Microsoft Lists</span><span class="tech-tag">Excel Avançado</span><span class="tech-tag">M365</span></div>
+          <div class="cyberware-gauge-wrap"><div class="cyberware-gauge-bar" data-width="94"></div></div>
+        </div>
+
+        <div class="cyberware-card">
+          <div class="card-top-hud"><span class="card-slot-badge">OPERATIONS // TÓPICO 06</span><span class="card-sync-val">92%</span></div>
+          <div class="card-icon-frame"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2" /><line x1="8" y1="21" x2="16" y2="21" /><line x1="12" y1="17" x2="12" y2="21" /></svg></div>
+          <h3 class="cyberware-name">Suporte TI &amp; Gestão Ágil</h3>
+          <p class="cyberware-desc">Suporte técnico e infraestrutura de TI, atendimento Help Desk a sistemas corporativos, versionamento de código com Git e GitHub, e organização de projetos com metodologia ágil Scrum e Trello.</p>
+          <div class="cyberware-tech-tags"><span class="tech-tag">Suporte TI &amp; Help Desk</span><span class="tech-tag">Git &amp; GitHub</span><span class="tech-tag">Scrum</span><span class="tech-tag">Trello</span></div>
+          <div class="cyberware-gauge-wrap"><div class="cyberware-gauge-bar" data-width="92"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SEÇÃO 3: PROJETOS EM DESTAQUE ═══ -->
+  <section class="cyber-section" id="projetos">
+    <div class="section-container">
+      <div class="section-header-block">
+        <div class="section-code-tag">PROJECT HUB // PRACTICAL SOLUTIONS</div>
+        <h2 class="section-headline">Projetos <span>em Destaque</span></h2>
+        <p class="section-subtext">Soluções em Power BI, Power Apps, modelagem SQL, scripts Python e fluxos de TI.</p>
+        <div class="cyber-divider"></div>
+      </div>
+
+      <div class="portfolio-filter-row">
+        <button class="cyber-filter-btn active" data-filter="all">TODOS OS PROJETOS</button>
+        <button class="cyber-filter-btn" data-filter="scrum">SCRUM MASTER</button>
+        <button class="cyber-filter-btn" data-filter="dba">DBA &amp; BANCO DE DADOS</button>
+        <button class="cyber-filter-btn" data-filter="fullstack">FULL-STACK &amp; PYTHON</button>
+      </div>
+
+      <div class="gigs-grid">
+        <div class="gig-card" data-category="scrum dba">
+          <div class="gig-visual grad-sql">
+            <span class="gig-threat-badge">SCRUM MASTER &amp; DBA</span>
+            <span class="gig-category-pill">FLEETMONITOR</span>
+          </div>
+          <div class="gig-content">
+            <h3 class="gig-title">FleetMonitor — Gestão Inteligente de Frotas</h3>
+            <p class="gig-description">
+              Plataforma web para centralizar o controle de veículos, motoristas, abastecimentos, manutenções e ordens
+              de serviço, com dashboards e uso de Inteligência Artificial para antecipar ocorrências e projetar custos.
+              <br /><br />
+              <strong>Participação:</strong> Como <strong>Scrum Master</strong>, facilitei as cerimônias ágeis,
+              organizei o backlog das sprints e removi impedimentos para manter o ritmo de entregas da equipe. Como
+              <strong>DBA</strong>, atuei na modelagem relacional do banco de dados, definição de entidades e
+              relacionamentos e garantia da integridade dos dados da frota.
+            </p>
+            <div class="gig-stack">
+              <span class="stack-chip">Scrum Master</span>
+              <span class="stack-chip">DBA</span>
+              <span class="stack-chip">Modelagem de Dados</span>
+              <span class="stack-chip">Gestão Ágil</span>
+              <span class="stack-chip">FleetMonitor</span>
+            </div>
+            <div class="gig-action-row">
+              <a href="https://github.com/RafaelAlbuquerque44/fleetmonitor/tree/feat/stack" target="_blank"
+                rel="noopener noreferrer" class="gig-link-btn">VER CÓDIGO NO GITHUB ➔</a>
+              <span class="gig-status-tag">● GESTÃO &amp; DADOS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gig-card" data-category="fullstack dba">
+          <div class="gig-visual grad-powerbi">
+            <span class="gig-threat-badge">EM DESENVOLVIMENTO</span>
+            <span class="gig-category-pill">CAFÉDB</span>
+          </div>
+          <div class="gig-content">
+            <h3 class="gig-title">CaféDB — Catálogo Colaborativo de Cafés</h3>
+            <p class="gig-description">
+              Plataforma web colaborativa para catalogação, avaliação sensorial e compartilhamento de experiências sobre
+              cafés especiais e tradicionais, inspirada na estrutura de catálogo e notas do IMDb.
+              <br /><br />
+              Conta com landing page editorial, autenticação segura (Argon2id + JWT em cookies HttpOnly com rotação),
+              catálogo interativo com carrosséis, busca em tempo real, diário de degustações, ficha técnica em modal e
+              gerenciamento completo de perfil.
+            </p>
+            <div class="gig-stack">
+              <span class="stack-chip">React &amp; TypeScript</span>
+              <span class="stack-chip">Tailwind CSS</span>
+              <span class="stack-chip">Python &amp; FastAPI</span>
+              <span class="stack-chip">SQLAlchemy</span>
+              <span class="stack-chip">SQLite / PostgreSQL</span>
+            </div>
+            <div class="gig-action-row">
+              <a href="#contact" class="gig-link-btn">DETALHES DO PROJETO ➔</a>
+              <span class="gig-status-tag wip">● EM DESENVOLVIMENTO</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SEÇÃO 4: TERMINAL TÉCNICO ═══ -->
+  <section class="cyber-section" id="terminal">
+    <div class="section-container">
+      <div class="section-header-block">
+        <div class="section-code-tag">INTERACTIVE SHELL // TECH-DECK CONSOLE</div>
+        <h2 class="section-headline">Terminal <span>Técnico</span></h2>
+        <p class="section-subtext">Execute comandos direto no console para consultar habilidades, projetos e ferramentas.</p>
+        <div class="cyber-divider"></div>
+      </div>
+
+      <div class="cyberdeck-terminal-box">
+        <div class="terminal-titlebar">
+          <div class="term-dots"><span class="term-dot red"></span><span class="term-dot yellow"></span><span class="term-dot green"></span></div>
+          <div class="term-title">TECH-ENGINE v4.2 // NIGHT-CITY-GATEWAY</div>
+          <div class="term-online-tag">ONLINE</div>
+        </div>
+
+        <div class="terminal-body" id="term-output">
+          <div class="term-output">BEM-VINDO AO TECH-DECK DE <span class="yellow">VINICIUS ALBINO</span>.
+ESPECIALIDADES: POWER BI, POWER APPS, POWER FX, SQL, PYTHON, EXCEL, TI &amp; GESTÃO ÁGIL
+DIGITE <span class="cyan">help</span> OU CLIQUE NOS BOTÕES ABAIXO PARA EXECUTAR CONSULTAS.</div>
+        </div>
+
+        <div class="term-shortcuts-row">
+          <button class="term-btn-chip" data-cmd="skills">skills</button>
+          <button class="term-btn-chip" data-cmd="projects">projects</button>
+          <button class="term-btn-chip" data-cmd="about">about</button>
+          <button class="term-btn-chip" data-cmd="stack">stack</button>
+          <button class="term-btn-chip" data-cmd="relic">relic</button>
+          <button class="term-btn-chip" data-cmd="contact">contact</button>
+          <button class="term-btn-chip" data-cmd="clear">clear</button>
+        </div>
+
+        <div class="term-input-wrap">
+          <div class="term-input-row">
+            <span class="term-prompt">vinicius@techdeck:~$</span>
+            <input type="text" class="term-input" id="term-cmd-input"
+              placeholder="digite um comando (ex: help, skills, projects, stack)..." autocomplete="off" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SEÇÃO 5: CONTATO ═══ -->
+  <section class="cyber-section" id="contact">
+    <div class="section-container">
+      <div class="section-header-block">
+        <div class="section-code-tag">PROFESSIONAL NETWORK // SECURE CHANNEL</div>
+        <h2 class="section-headline">Conexão <span>Profissional</span></h2>
+        <p class="section-subtext">Aberto para conexões com outros profissionais, troca de experiências e oportunidades de carreira.</p>
+        <div class="cyber-divider"></div>
+      </div>
+
+      <div class="holocall-grid">
+        <div class="holo-info-panel">
+          <div class="holo-transmission-status"><span class="hud-dot green"></span> CANAL PROFISSIONAL ATIVO // CONECTADO</div>
+
+          <div class="holo-avatar-wrap">
+            <div class="holo-avatar-frame">VA</div>
+            <div>
+              <div class="holo-name">Vinicius Albino</div>
+              <div class="holo-handle">Análise de Dados &amp; Power Platform</div>
+            </div>
+          </div>
+
+          <p class="holo-intro-text">
+            Gostou dos projetos ou tem interesse em conversar sobre Power BI, Power Apps, SQL,
+            infraestrutura de TI ou novas oportunidades? Fique à vontade para me enviar uma mensagem ou se conectar pelas redes profissionais.
+          </p>
+
+          <div class="holo-details-list">
+            <div class="holo-detail-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect x="2" y="9" width="4" height="12" /><circle cx="4" cy="4" r="2" /></svg>
+              <a href="https://www.linkedin.com/in/vinicius-albino-06b497209/" target="_blank" rel="noopener noreferrer">linkedin.com/in/vinicius-albino-06b497209/</a>
+            </div>
+            <div class="holo-detail-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" /></svg>
+              <a href="https://github.com/Vinas86" target="_blank" rel="noopener noreferrer">github.com/Vinas86</a>
+            </div>
+            <div class="holo-detail-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" /><polyline points="22,6 12,13 2,6" /></svg>
+              <a href="mailto:viniciusalbino26@gmail.com">viniciusalbino26@gmail.com</a>
+            </div>
+            <div class="holo-detail-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" /></svg>
+              <span>Araras - SP, Brasil</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="holo-form-panel">
+          <form id="holocall-form">
+            <input type="text" name="_honey" class="sr-only-honey" />
+            <div class="cyber-form-group">
+              <label class="cyber-label" for="contact-name">Seu Nome / Identificação</label>
+              <input type="text" id="contact-name" name="name" class="cyber-input" placeholder="Ex: Seu Nome ou Empresa" required />
+            </div>
+            <div class="cyber-form-group">
+              <label class="cyber-label" for="contact-email">Email de Contato</label>
+              <input type="email" id="contact-email" name="email" class="cyber-input" placeholder="seu-email@dominio.com" required />
+            </div>
+            <div class="cyber-form-group">
+              <label class="cyber-label" for="contact-type">Assunto do Contato</label>
+              <select id="contact-type" name="subject" class="cyber-select">
+                <option value="Networking Profissional em Dados &amp; TI">Networking Profissional em Dados &amp; TI</option>
+                <option value="Oportunidade Profissional (Vaga/Projeto)">Oportunidade Profissional (Vaga/Projeto)</option>
+                <option value="Outros Assuntos">Outros Assuntos</option>
+              </select>
+            </div>
+            <div class="cyber-form-group">
+              <label class="cyber-label" for="contact-msg">Mensagem</label>
+              <textarea id="contact-msg" name="message" class="cyber-textarea" placeholder="Escreva sua mensagem, proposta ou consideração..." required></textarea>
+            </div>
+            <button type="submit" class="cp-btn-primary btn-full" id="holocall-submit">
+              <span>ENVIAR MENSAGEM</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13" /><polygon points="22 2 15 22 11 13 2 9 22 2" /></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ RODAPÉ ═══ -->
+  <footer class="cyber-footer">
+    <div class="footer-inner">
+      <div class="footer-copy">NIGHT CITY // © 2077 <span>VINICIUS ALBINO</span> — POWER BI, POWER APPS, SQL &amp; TI. TODOS OS DIREITOS RESERVADOS.</div>
+      <div class="footer-links">
+        <a href="#home">// TOPO</a>
+        <a href="#dossier">// PERFIL</a>
+        <a href="#cyberware">// HABILIDADES</a>
+        <a href="#projetos">// PROJETOS</a>
+        <a href="#contact">// CONTATO</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="cyberpunk.js"></script>
+</body>
+
+</html>
